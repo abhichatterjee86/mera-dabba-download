@@ -1,6 +1,6 @@
 {
-  "version": "1.6.0",
+  "version": "1.7.0",
   "file": "mera-dabba.apk",
-  "sha256": "4b7e28b9de46fc544c6f6c8cae1072616de4d896905b66ef69c4a4d85e61d476",
-  "notes": "New: \"Why Mera Dabba?\" shows in 3 lines how it helps you, a \"Not now\" button on the login screen, clearer icons, easier example screens and many small fixes from tester feedback."
+  "sha256": "84b9b7528067bc6e175dfb673edae02dc3e8f678276c74d00edf25f96a5f3861",
+  "notes": "New: Dabbu is now in 3D - he waves, catches what you save and rings for your reminders. The app icon shows his mood: ringing when something is coming today, worried if you missed a reminder, proud when all is done. The home screen widget has the 3D Dabbu too."
 }
