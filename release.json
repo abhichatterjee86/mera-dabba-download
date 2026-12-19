@@ -1,6 +1,6 @@
 {
   "version": "1.7.0",
   "file": "mera-dabba.apk",
-  "sha256": "06fb56d354b9aa935001d77506e3330e8aab192b25116dcc93f7d3c078ecea59",
-  "notes": "New: tap Done or In 1 hour on a reminder notification without the app opening. Also: zoom into saved photos and papers, Key details on saved papers, and 'Wrong place? Move it' - move a thing to the right section and Dabbu remembers your way."
+  "sha256": "4da1c399fe17e7db00a7495b1b9ffa0f81b683f520e2ffe00721f61726b66796",
+  "notes": "New: ask Dabbu a full question and he answers from everything you saved. Photo memory cards, My day with Dabbu's morning brief, notes and lists on saved things, the Memories tab, and many fixes."
 }
